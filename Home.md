@@ -4,5 +4,5 @@ This wiki shows how to test our Code live. This code was written for pure academ
 
 This wiki is now only in German available.
 
-Step 1 - Google Chrome
+[Step 1 - Google Chrome](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-1---Google-Chrome)
 
