@@ -5,3 +5,4 @@ Installation des Skripts
 https://raw.githubusercontent.com/Svenwas3f/energy-Air-game-Bot-2019/master/bot.js und klicke auf «Importieren».
 4. Es öffnet sich ein Fenster. Klicken Sie auf «installieren»
 5. Das Skript ist nun installiert und Sie können https://game.energy.ch öffnen. Melden Sie sich mit Ihrer Mobilenummer an und der Bot startet automatisch. 
+
