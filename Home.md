@@ -6,8 +6,8 @@ This wiki shows how to test our Code live. This code was written for pure academ
 
 This wiki is now only in German available.
 
-[Step 1 - Google Chrome](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-1---Google-Chrome)
-[Step 2 - Tampermonkey installation](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-2---Tampermonkey-Installation)
-[Step 3 - Konfiguration of tampermonkey](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-3---Konfiguration-von-Tampermonkey)
+[Step 1 - Google Chrome](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-1---Google-Chrome)<br />
+[Step 2 - Tampermonkey installation](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-2---Tampermonkey-Installation)<br />
+[Step 3 - Konfiguration of tampermonkey](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-3---Konfiguration-von-Tampermonkey)<br />
 [Step 4 - Installation of the skript](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-4---Installation-des-Skripts)
 
