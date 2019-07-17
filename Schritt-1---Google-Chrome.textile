@@ -3,7 +3,7 @@
 Google Chrome Webbrowser Installation Sofern Sie Google Chrome schon installiert haben, können Sie direkt zu Schritt 2 gehen.
 
 1. Um den Google Chrome Webbrowser zu installieren, öffnen Sie einen beliebigen Browser (Firefox, Safari, Opera, Edge oder Internetexplorer). 
-2. Suchen Sie nach «Google Chrome Webbrowser download» oder gehen Sie auf "https://www.google.com/intl/de/chrome/":https://www.google.com/intl/de/chrome/ (12.07.2019) und klicken auf Download.
+2. Suchen Sie nach «Google Chrome Webbrowser download» oder gehen Sie auf <a href="https://www.google.com/intl/de/chrome/" target="_blank">https://www.google.com/intl/de/chrome/</a> (12.07.2019) und klicken auf Download.
 3. Folgen Sie nun der Installationsanleitung.
 
 "Schritt 2":https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-2---Tampermonkey-Installation
