@@ -4,7 +4,7 @@ This wiki shows how to test our code live. This code was written for pure academ
 
 `-- Bot currently not working --`
 
-This wiki is now only in German available.
+This wiki is currently only available in German.
 
 [Step 1 - Google Chrome](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-1---Google-Chrome)<br />
 [Step 2 - Tampermonkey installation](https://github.com/Svenwas3f/energy-Air-game-Bot-2019/wiki/Schritt-2---Tampermonkey-Installation)<br />
