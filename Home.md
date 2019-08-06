@@ -2,7 +2,7 @@
 
 This wiki shows how to test our code live. This code was written for pure academic purposes and should not be used to play the Energy Air Game for comercial interests as it is unfair. Use the bot at your own risk.
 
-`-- Bot currently not working --`
+`-- Bot currently working --`
 
 This wiki is currently only available in German.
 
